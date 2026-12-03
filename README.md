@@ -6,8 +6,8 @@ Dua contoh hyperparameter tuning dengan TensorFlow/Keras pada model MLP untuk da
 
 | Notebook | Isi | Buka |
 |---|---|---|
-| `hyperparameter_tuning.ipynb` | Random Search manual, 12 trial, 3 hyperparameter | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ahmad-fathan/Deep-Learning-Course/blob/main/hyperparameter-tuning/hyperparameter_tuning.ipynb) |
-| `hyperparameter_tuning_optuna.ipynb` | Optuna: sampler TPE + pruner Hyperband | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ahmad-fathan/Deep-Learning-Course/blob/main/hyperparameter-tuning/hyperparameter_tuning_optuna.ipynb) |
+| `hyperparameter_tuning.ipynb` | Random Search manual, 12 trial, 3 hyperparameter | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Dffarhn2004/TugasDeepLearningHyperparameterTuning/blob/main/hyperparameter_tuning.ipynb) |
+| `hyperparameter_tuning_optuna.ipynb` | Optuna: sampler TPE + pruner Hyperband | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Dffarhn2004/TugasDeepLearningHyperparameterTuning/blob/main/hyperparameter_tuning_optuna.ipynb) |
 
 Hyperparameter yang dituning: `lr` (skala logaritmik), `units`, `dropout`. `batch_size` tetap 32 pada kedua notebook, dan jumlah epoch tidak dicari karena early stopping / pruning.
 
